@@ -1,0 +1,17 @@
+../Core/Src/main.c:113:6:actualizar_parqueos	3
+../Core/Src/main.c:128:6:funcion_7seg	17
+../Core/Src/main.c:170:6:actualizar_parqueos_anexo	6
+../Core/Src/main.c:210:5:main	13
+../Core/Src/main.c:324:6:SystemClock_Config	3
+../Core/Src/main.c:372:13:MX_ADC1_Init	6
+../Core/Src/main.c:451:13:MX_I2C1_Init	2
+../Core/Src/main.c:485:13:MX_SPI1_Init	2
+../Core/Src/main.c:523:13:MX_TIM1_Init	7
+../Core/Src/main.c:598:13:MX_USART2_UART_Init	2
+../Core/Src/main.c:629:13:MX_DMA_Init	1
+../Core/Src/main.c:650:13:MX_GPIO_Init	1
+../Core/Src/main.c:703:6:HAL_I2C_ListenCpltCallback	1
+../Core/Src/main.c:708:6:HAL_I2C_AddrCallback	3
+../Core/Src/main.c:718:6:HAL_I2C_SlaveRxCpltCallback	4
+../Core/Src/main.c:731:6:HAL_I2C_ErrorCallback	1
+../Core/Src/main.c:742:6:Error_Handler	1
